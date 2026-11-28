@@ -1,0 +1,20 @@
+{
+	frankenphp
+}
+
+{$SERVER_NAME::80} {
+	encode zstd br gzip
+
+	# API Symfony
+	handle /api* {
+		root * /app/public
+		php_server
+	}
+
+	# Front Angular
+	handle {
+		root * /srv/front
+		try_files {path} /index.html
+		file_server
+	}
+}

@@ -1,0 +1,8 @@
+.git
+**/node_modules
+frontend/dist
+frontend/.angular
+backend/vendor
+backend/var
+backend/.env.local
+docker/.env
